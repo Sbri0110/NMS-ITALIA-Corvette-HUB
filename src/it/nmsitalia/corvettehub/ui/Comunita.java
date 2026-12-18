@@ -6,9 +6,9 @@ import javax.swing.*;
 
 /** Invito condiviso. Connessione solo quando l'utente preme il pulsante. */
 public final class Comunita {
-    public static final String DISCORD = "https://discord.gg/uvDTR3wRMg";
+    public static final String DISCORD = "https://discord.gg/skU3KBtJ32";
     /** Il nome del server Discord della community. */
-    public static final String NOME_SERVER = "[AGIT] Alleanza Galattica Italiana";
+    public static final String NOME_SERVER = "GamX Multigaming";
     private Comunita() { }
     public static JButton pulsante() {
         JButton b = new JButton(NOME_SERVER + "  \u2197", new Segno("discord"));

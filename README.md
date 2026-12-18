@@ -12,9 +12,9 @@ No Man's Sky.
 [![Licenza](https://img.shields.io/badge/licenza-Apache%202.0-blue.svg)](LICENSE)
 [![Versione](https://img.shields.io/badge/versione-1.2.4-orange.svg)](../../releases)
 [![Piattaforma](https://img.shields.io/badge/piattaforma-Windows-0078D6.svg)](#requisiti)
-[![Discord](https://img.shields.io/badge/Discord-AGIT%20Alleanza%20Galattica%20Italiana-5865F2.svg?logo=discord&logoColor=white)](https://discord.gg/uvDTR3wRMg)
+[![Discord](https://img.shields.io/badge/Discord-GamX%20Multigaming-5865F2.svg?logo=discord&logoColor=white)](https://discord.gg/skU3KBtJ32)
 
-**[Entra nel Discord \[AGIT\] Alleanza Galattica Italiana](https://discord.gg/uvDTR3wRMg)** ·
+**[Entra nel Discord GamX Multigaming](https://discord.gg/skU3KBtJ32)** ·
 [Scarica](../../releases/latest) ·
 [Segnala un problema](../../issues)
 
@@ -31,7 +31,7 @@ No Man's Sky.
 
 ## Cos'è
 
-Un workspace dedicato alla tua flotta, con navigazione laterale, statistiche a schede, anteprime e libreria locale. Il pulsante **[AGIT] Alleanza Galattica Italiana**, sempre visibile nella testata, apre la community nel browser.
+Un workspace dedicato alla tua flotta, con navigazione laterale, statistiche a schede, anteprime e libreria locale. Il pulsante **GamX Multigaming**, sempre visibile nella testata, apre la community nel browser.
 
 Le funzioni principali:
 
@@ -249,6 +249,6 @@ Questo progetto non è affiliato a Hello Games e non è approvato da Hello Games
 
 <br>
 
-**[\[AGIT\] Alleanza Galattica Italiana](https://discord.gg/uvDTR3wRMg)**
+**[GamX Multigaming](https://discord.gg/skU3KBtJ32)**
 
 </div>

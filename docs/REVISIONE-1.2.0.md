@@ -10,7 +10,7 @@ cartella del programma è stato ricompilato alla versione 1.2.0.
   laterale, statistiche a carte, griglie e anteprime coordinate.
 - Schermata iniziale ridisegnata con introduzione e selezione della partita.
 - Pulsante **Discord NMS ITALIA** visibile in entrambe le schermate:
-  `https://discord.gg/uvDTR3wRMg`. Apre il browser solo dopo il clic;
+  `https://discord.gg/skU3KBtJ32`. Apre il browser solo dopo il clic;
   se il browser non è disponibile, mostra un indirizzo selezionabile.
 - Rilevamento, lettura e ricaricamento dei salvataggi fuori dal thread grafico.
 - Comandi bloccati durante lettura e scrittura; avviso prima di abbandonare

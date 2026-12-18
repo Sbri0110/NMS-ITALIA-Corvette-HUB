@@ -118,7 +118,7 @@ public final class Regressioni {
         ok(e.ok() && e.naveAttiva==-1,"PrimaryShip assente non diventa nave zero");
         ok(e.corvette.get(0).getIndiceNave()==-1 && !e.corvette.get(0).isAttiva(),"UserData assente non diventa indice zero");
         ok(SaveLocator.apri(null,"Steam")==null,"percorso manuale null");
-        ok(Comunita.DISCORD.equals("https://discord.gg/uvDTR3wRMg"),"invito Discord richiesto");
+        ok(Comunita.DISCORD.equals("https://discord.gg/skU3KBtJ32"),"invito Discord richiesto");
         ok(SaveSlotInfo.nomeModalita(fn.ln).equals("Sopravvivenza"),"modalita Sopravvivenza corretta");
         ok(SaveSlotInfo.nomeModalita(fn.lo).equals("Creativa"),"modalita Creativa corretta");
         ok(SaveSlotInfo.nomeModalita(fn.lr).equals("Spedizione"),"modalita Spedizione corretta");
